@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+logs/
+output/
+input_pdfs/*.pdf
