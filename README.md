@@ -23,7 +23,7 @@ Incluye un generador de facturas de prueba (`generar_facturas_demo.py`) para pro
 
 ### Detalle de facturas extraídas
 
-![Detalle de facturas en Excel](docs/detalle_facturas.PNG)
+![Detalle de facturas en Excel](docs/Detalle_facturas.PNG)
 
 ## Estructura
 
@@ -41,3 +41,28 @@ Incluye un generador de facturas de prueba (`generar_facturas_demo.py`) para pro
    cd Invoice-PDF-Extractor
    python -m venv venv
    ```
+
+Activa el entorno virtual e instala las dependencias
+
+# Windows (PowerShell)
+
+.\venv\Scripts\Activate.ps1
+
+# Linux / macOS
+
+source venv/bin/activate
+
+pip install -r requirements.txt
+Genera el lote de facturas de prueba:
+
+Bash
+python generar_facturas_demo.py
+Ejecuta el extractor:
+
+# Ejecución estándar
+
+python main.py
+
+# Rutas personalizadas por terminal
+
+python main.py --entrada input_pdfs --salida output/reporte.xlsx --cuarentena output/cuar
