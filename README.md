@@ -23,7 +23,7 @@ Incluye un generador de facturas de prueba (`generar_facturas_demo.py`) para pro
 
 ### Detalle de facturas extraídas
 
-![Detalle de facturas en Excel](docs/Detalle_facturas.PNG)
+![Detalle de facturas en Excel](docs/Detalle_Facturas.PNG)
 
 ## Estructura
 
